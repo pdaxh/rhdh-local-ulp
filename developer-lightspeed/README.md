@@ -267,16 +267,16 @@ If your issue persists, please [open an issue on GitHub](https://github.com/your
 
   | Field | Type | Required | Default | Description |
   |-------|------|----------|---------|-------------|
-  | `servers` | Array | ✅ Yes | - | Array of LLM server configurations |
-  | `servers[].id` | String | ✅ Yes | - | Unique identifier for the server |
-  | `servers[].url` | String | ✅ Yes | - | Base URL of the LLM server with OpenAI API compatibility |
-  | `servers[].token` | String | ✅ Yes | - | Authentication token or API key for accessing the server |
-  | `questionValidation` | Boolean | ❌ No | `true` | Enable/disable question validation for security |
-  | `prompts` | Array | ❌ No | Built-in prompts | Custom welcome prompts for users |
-  | `prompts[].title` | String | ✅ Yes* | - | Display title for the prompt (*required if prompts array is provided) |
-  | `prompts[].message` | String | ✅ Yes* | - | The actual prompt text/question (*required if prompts array is provided) |
-  | `servicePort` | Number | ❌ No | `8080` | Port for lightspeed backend service |
-  | `systemPrompt` | String | ❌ No | RHDH default | Custom system prompt to override default behavior |
+  | `servers` | Array | Yes | - | Array of LLM server configurations |
+  | `servers[].id` | String | Yes | - | Unique identifier for the server |
+  | `servers[].url` | String | Yes | - | Base URL of the LLM server with OpenAI API compatibility |
+  | `servers[].token` | String | Yes | - | Authentication token or API key for accessing the server |
+  | `questionValidation` | Boolean | No | `true` | Enable/disable question validation for security |
+  | `prompts` | Array | No | Built-in prompts | Custom welcome prompts for users |
+  | `prompts[].title` | String | Yes* | - | Display title for the prompt (*required if prompts array is provided) |
+  | `prompts[].message` | String | Yes* | - | The actual prompt text/question (*required if prompts array is provided) |
+  | `servicePort` | Number | No | `8080` | Port for lightspeed backend service |
+  | `systemPrompt` | String | No | RHDH default | Custom system prompt to override default behavior |
 
   ### Example Configurations
 

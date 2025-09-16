@@ -2,26 +2,26 @@
 
 This guide shows you how to integrate your RHDH Local with OpenShift for enhanced development workflows.
 
-## 🎯 What You Can Do with OpenShift Integration
+## What You Can Do with OpenShift Integration
 
 ### **Current RHDH Features:**
-- ✅ **Service Catalog** - Browse and manage services
-- ✅ **TechDocs** - Documentation management  
-- ✅ **Software Templates** - Create new projects
-- ✅ **Search** - Find services, docs, and more
-- ✅ **API Documentation** - OpenAPI specs
-- ✅ **Tech Radar** - Technology visualization
+- **Service Catalog** - Browse and manage services
+- **TechDocs** - Documentation management  
+- **Software Templates** - Create new projects
+- **Search** - Find services, docs, and more
+- **API Documentation** - OpenAPI specs
+- **Tech Radar** - Technology visualization
 - ✅ **Quay Integration** - Container registry
 
 ### **With OpenShift Integration, You Get:**
-- 🔧 **Kubernetes/OpenShift Plugin** - View and manage OpenShift resources
-- 🚀 **ArgoCD Integration** - GitOps workflow management
-- 📊 **Cluster Monitoring** - See pods, services, deployments
-- 🔄 **Pipeline Management** - OpenShift Pipelines integration
-- 📈 **Resource Monitoring** - CPU, memory, storage usage
-- 🛠️ **Service Mesh** - Istio integration (if enabled)
+- **Kubernetes/OpenShift Plugin** - View and manage OpenShift resources
+- **ArgoCD Integration** - GitOps workflow management
+- **Cluster Monitoring** - See pods, services, deployments
+- **Pipeline Management** - OpenShift Pipelines integration
+- **Resource Monitoring** - CPU, memory, storage usage
+- **Service Mesh** - Istio integration (if enabled)
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### **Step 1: Get OpenShift Cluster Access**
 
@@ -88,7 +88,7 @@ docker compose logs rhdh
 3. **Click on your Python app** - You should see a "Kubernetes" tab
 4. **View OpenShift Resources** - Pods, services, deployments
 
-## 🔧 Available OpenShift Features
+## Available OpenShift Features
 
 ### **Kubernetes Plugin Features:**
 - **Resource Overview** - See all Kubernetes resources
@@ -108,7 +108,7 @@ docker compose logs rhdh
 - **Task Management** - Monitor individual tasks
 - **Logs and Artifacts** - Access pipeline outputs
 
-## 🎯 What You Can Do Now
+## What You Can Do Now
 
 ### **1. Browse Your Services:**
 - View your Python app in the catalog
@@ -130,7 +130,7 @@ docker compose logs rhdh
 - Deploy to OpenShift
 - Monitor through RHDH
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### **Common Issues:**
 
@@ -173,7 +173,7 @@ oc auth can-i get pods --as=system:serviceaccount:default:rhdh-service-account
 4. **Create Templates** - Build reusable deployment templates
 5. **Monitor Everything** - Use RHDH as your central dashboard
 
-## 🔗 Useful Links
+## Useful Links
 
 - [Red Hat Developer Hub Documentation](https://docs.redhat.com/en/documentation/red_hat_developer_hub/)
 - [OpenShift Documentation](https://docs.openshift.com/)

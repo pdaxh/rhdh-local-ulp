@@ -2,7 +2,7 @@
 
 Welcome to my personal RHDH Local setup - customized for my development workflow and learning!
 
-## 🎯 What's Included
+## What's Included
 
 This repository contains my personalized Red Hat Developer Hub Local configuration with:
 
@@ -11,7 +11,7 @@ This repository contains my personalized Red Hat Developer Hub Local configurati
 - **Custom Catalog Entities** - My services and APIs properly documented
 - **Personal Configuration** - Tailored for my development needs
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Docker and Docker Compose
@@ -36,7 +36,7 @@ open http://localhost:7007
 - **Login**: Use "GUEST" for now
 - **Catalog**: Browse my services and APIs
 
-## 📋 My Services
+## My Services
 
 ### Python Flask App
 - **Type**: Web Service
@@ -49,7 +49,7 @@ open http://localhost:7007
 - **Contains**: All my personal services and tools
 - **Owner**: Me (user:default/user)
 
-## 🔧 Customization
+## Customization
 
 ### Adding New Services
 1. Edit `configs/catalog-entities/components.override.yaml`
@@ -61,7 +61,7 @@ open http://localhost:7007
 - `configs/catalog-entities/components.override.yaml` - My custom services
 - `configs/catalog-entities/users.override.yaml` - User management
 
-## 🛠️ Management Commands
+## Management Commands
 
 ```bash
 # Start RHDH
@@ -90,7 +90,7 @@ This setup is perfect for learning Red Hat Developer Hub:
 4. **Search** - Explore the search capabilities
 5. **TechDocs** - Documentation management (when added)
 
-## 🔄 Updates from Upstream
+## Updates from Upstream
 
 To get updates from the original RHDH Local:
 
@@ -105,7 +105,7 @@ git fetch upstream
 git merge upstream/main
 ```
 
-## 📝 Notes
+## Notes
 
 - This is my personal development setup
 - Based on Red Hat Developer Hub Local
@@ -113,7 +113,7 @@ git merge upstream/main
 - Not for production use
 - Full control over all configurations
 
-## 🤝 Contributing
+## Contributing
 
 This is my personal repository, but I'm happy to share learnings and improvements!
 
