@@ -84,6 +84,10 @@ catalog:
       target: /opt/app-root/src/configs/catalog-entities/components.yaml
       rules:
         - allow: [Component, System]
+    - type: file
+      target: /opt/app-root/src/configs/catalog-entities/components.override.yaml
+      rules:
+        - allow: [Component, System, API]
     # Load Frontend Dynamic Plugin Software Template.
     # Using this template in RHDH requires GitHub integration to be set up.
     - type: url
